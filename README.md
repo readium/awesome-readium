@@ -162,6 +162,8 @@ A separate list of LCP adopters is maintained by EDRLab [here](https://www.edrla
 * 🇸🇬 [SUSS Reader](https://www.suss.edu.sg/) (Singapore University of Social Sciences)
   * [Apple AppStore](https://apps.apple.com/sg/app/suss-reader-for-ebooks-epubs/id1477574366)
   * [Google Play Store](https://play.google.com/store/apps/details?id=sg.edu.suss.etp.sreader2)
+* 🇺🇸 [Lecturn](https://github.com/zakjholt/lecturn) - Open-source Android reader for OPDS catalogs and Grimmory servers, with reading-progress sync
+  * [GitHub Releases](https://github.com/zakjholt/lecturn/releases)
 
 ## Compatible with Readium Web Publications
 
